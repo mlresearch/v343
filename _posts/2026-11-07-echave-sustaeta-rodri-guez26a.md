@@ -41,7 +41,7 @@ bibtex_author: '{Echave-Sustaeta Rodr\''{\i}guez}, Ignacio and Abiad, Aida and R
   Frank'
 author:
 - given: Ignacio
-  family: Echave-Sustaeta Rodrı́guez
+  family: Echave-Sustaeta Rodríguez
 - given: Aida
   family: Abiad
 - given: Frank
